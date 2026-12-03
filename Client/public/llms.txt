@@ -1,0 +1,13 @@
+# YTStitch — Free 4K 60fps YouTube Video & Audio Downloader
+
+> YTStitch is a free, browser-based YouTube video and audio downloader supporting resolutions from 360p up to 4K 60fps and 8K with synchronized sound, as well as standalone M4A and WebM audio tracks, with no registration or saved user history.
+
+## Key Features
+- **All Video Resolutions with Sound:** Download 360p, 480p, 720p60, 1080p60 Full HD, 1440p60 2K, 2160p60 4K, and 4320p 8K videos with picture and audio included.
+- **Audio-Only Extraction:** Download standalone high-bitrate M4A and WebM audio files.
+- **No Sign-Up or App Needed:** Works directly in desktop and mobile browsers without accounts, login, or tracking.
+
+## How to Use
+1. Paste any YouTube video or Shorts URL into the search bar.
+2. Select Video + Audio (with 60fps prioritized) or Audio Only.
+3. Click Download to save the file directly to your device.
